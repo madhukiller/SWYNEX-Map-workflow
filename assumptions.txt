@@ -1,0 +1,20 @@
+
+PROJECT: SWYNEX TASK 1 - LEAD ROUTING
+
+1. Small business leads -> SMB Sales Team
+2. Mid-market leads -> Mid-Market Sales Team
+3. Enterprise leads -> Enterprise Sales Team
+
+STATUS RULES:
+- Open: Route to assigned segment owner.
+- Pending: Place in pending follow-up queue.
+- Closed: Mark as completed.
+
+VALIDATION RULES:
+- Required fields cannot be empty.
+- Segment must match an approved segment.
+- Status must be open, pending or closed.
+- Attempt must be a positive integer.
+
+All input records are fictional and synthetic.
+The original dataset is preserved.

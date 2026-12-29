@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Open | SMB Sales Team | Assigned to sales team,Open | SMB Sales Team | Assigned to sales team,PASS,"Input: {'segment': 'Small business', 'status': 'open', 'attempt': 1}; Observed: Open | SMB Sales Team | Assigned to sales team"
+T02,Missing or empty input,Invalid | Unassigned | Invalid segment,Invalid | Unassigned | Invalid segment,PASS,"Input: {'segment': None, 'status': 'open', 'attempt': 1}; Observed: Invalid | Unassigned | Invalid segment"
+T03,Constraint violation,Invalid | Unassigned | Invalid attempt,Invalid | Unassigned | Invalid attempt,PASS,"Input: {'segment': 'Enterprise', 'status': 'open', 'attempt': 5}; Observed: Invalid | Unassigned | Invalid attempt"
